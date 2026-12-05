@@ -1,0 +1,282 @@
+hats:
+  royale-cap:
+    name: Royale Cap
+    material: PAPER
+    item-model: 'royale:hat_royale_cap'
+    price: 0
+    permission: ''
+  crown:
+    name: Crown
+    material: PAPER
+    item-model: 'royale:hat_crown'
+    reward-only: true
+    permission: ''
+  pink-beanie:
+    name: Pink Beanie
+    material: PAPER
+    item-model: 'royale:hat_pink_beanie'
+    reward-only: true
+    permission: ''
+  purple-headband:
+    name: Purple Headband
+    material: PAPER
+    item-model: 'royale:hat_purple_headband'
+    reward-only: true
+    permission: ''
+  crocodile:
+    name: Crocodile
+    material: PAPER
+    item-model: 'royale:hat_crocodile'
+    price: 3500
+    permission: ''
+  goldfish:
+    name: Goldfish
+    material: PAPER
+    item-model: 'royale:hat_goldfish'
+    price: 2500
+    permission: ''
+  fish-tank:
+    name: Fish Tank
+    material: PAPER
+    item-model: 'royale:hat_fish_tank'
+    price: 4000
+    permission: ''
+  gentleman-squid:
+    name: Gentleman Squid
+    material: PAPER
+    item-model: 'royale:hat_gentleman_squid'
+    price: 3500
+    permission: ''
+  jellyfish:
+    name: Jellyfish
+    material: PAPER
+    item-model: 'royale:hat_jellyfish'
+    price: 2500
+    permission: ''
+  glow-squid:
+    name: Glow Squid
+    material: PAPER
+    item-model: 'royale:hat_glow_squid'
+    price: 3500
+    permission: ''
+  clownfish:
+    name: Clownfish
+    material: PAPER
+    item-model: 'royale:hat_clownfish'
+    price: 3000
+    permission: ''
+  bone-shark:
+    name: Bone Shark
+    material: PAPER
+    item-model: 'royale:hat_bone_shark'
+    price: 4500
+    permission: ''
+  shark-bite:
+    name: Shark Bite
+    material: PAPER
+    item-model: 'royale:hat_shark_bite'
+    price: 4000
+    permission: ''
+  snorkel:
+    name: Snorkel Mask
+    material: PAPER
+    item-model: 'royale:hat_snorkel'
+    price: 2000
+    permission: ''
+  shark-fin:
+    name: Shark Fin
+    material: PAPER
+    item-model: 'royale:hat_shark_fin'
+    price: 1500
+    permission: ''
+  pirate-octopus:
+    name: Pirate Octopus
+    material: PAPER
+    item-model: 'royale:hat_pirate_octopus'
+    price: 5000
+    permission: ''
+  pufferfish:
+    name: Pufferfish
+    material: PAPER
+    item-model: 'royale:hat_pufferfish'
+    price: 3000
+    permission: ''
+  shiny-crocodile:
+    name: Shiny Crocodile
+    material: PAPER
+    item-model: 'royale:hat_crocodile_shiny'
+    price: 7000
+    glint: true
+    permission: ''
+  shiny-goldfish:
+    name: Shiny Goldfish
+    material: PAPER
+    item-model: 'royale:hat_goldfish_shiny'
+    price: 5000
+    glint: true
+    permission: ''
+  shiny-fish-tank:
+    name: Shiny Fish Tank
+    material: PAPER
+    item-model: 'royale:hat_fish_tank_shiny'
+    price: 8000
+    glint: true
+    permission: ''
+  shiny-gentleman-squid:
+    name: Shiny Gentleman Squid
+    material: PAPER
+    item-model: 'royale:hat_gentleman_squid_shiny'
+    price: 7000
+    glint: true
+    permission: ''
+  shiny-jellyfish:
+    name: Shiny Jellyfish
+    material: PAPER
+    item-model: 'royale:hat_jellyfish_shiny'
+    price: 5000
+    glint: true
+    permission: ''
+  shiny-glow-squid:
+    name: Shiny Glow Squid
+    material: PAPER
+    item-model: 'royale:hat_glow_squid_shiny'
+    price: 7000
+    glint: true
+    permission: ''
+  shiny-clownfish:
+    name: Shiny Clownfish
+    material: PAPER
+    item-model: 'royale:hat_clownfish_shiny'
+    price: 6000
+    glint: true
+    permission: ''
+  shiny-bone-shark:
+    name: Shiny Bone Shark
+    material: PAPER
+    item-model: 'royale:hat_bone_shark_shiny'
+    price: 9000
+    glint: true
+    permission: ''
+  shiny-shark-bite:
+    name: Shiny Shark Bite
+    material: PAPER
+    item-model: 'royale:hat_shark_bite_shiny'
+    price: 8000
+    glint: true
+    permission: ''
+  shiny-snorkel:
+    name: Shiny Snorkel Mask
+    material: PAPER
+    item-model: 'royale:hat_snorkel_shiny'
+    price: 4000
+    glint: true
+    permission: ''
+  shiny-shark-fin:
+    name: Shiny Shark Fin
+    material: PAPER
+    item-model: 'royale:hat_shark_fin_shiny'
+    price: 3000
+    glint: true
+    permission: ''
+  shiny-pirate-octopus:
+    name: Shiny Pirate Octopus
+    material: PAPER
+    item-model: 'royale:hat_pirate_octopus_shiny'
+    price: 10000
+    glint: true
+    permission: ''
+  shiny-pufferfish:
+    name: Shiny Pufferfish
+    material: PAPER
+    item-model: 'royale:hat_pufferfish_shiny'
+    price: 6000
+    glint: true
+    permission: ''
+
+kill-effects:
+  statue:
+    name: Stone Statue
+    material: STONE
+    price: 2500
+    effect: STATUE
+    permission: ''
+  lightning:
+    name: Thunder Strike
+    material: LIGHTNING_ROD
+    price: 1500
+    effect: LIGHTNING
+    permission: ''
+  frozen:
+    name: Frozen
+    material: BLUE_ICE
+    price: 2000
+    effect: FROZEN
+    permission: ''
+  gravestone:
+    name: Gravestone
+    material: MOSSY_COBBLESTONE
+    price: 1800
+    effect: GRAVESTONE
+    permission: ''
+  rocket:
+    name: Head Rocket
+    material: FIREWORK_ROCKET
+    price: 2200
+    effect: ROCKET
+    permission: ''
+  souls:
+    name: Soul Ascend
+    material: SOUL_LANTERN
+    price: 1200
+    effect: SOULS
+    permission: ''
+  anvil:
+    name: Anvil Drop
+    material: ANVIL
+    price: 1600
+    effect: ANVIL
+    permission: ''
+  blood:
+    name: Blood Burst
+    material: REDSTONE
+    price: 600
+    effect: BLOOD
+    permission: ''
+  firework:
+    name: Firework
+    material: FIREWORK_STAR
+    price: 1000
+    effect: FIREWORK
+    permission: ''
+  explosion:
+    name: Explosion
+    material: TNT
+    price: 800
+    effect: EXPLOSION
+    permission: ''
+  hearts:
+    name: Hearts
+    material: POPPY
+    price: 700
+    effect: HEARTS
+    permission: ''
+
+victory-effects:
+  fireworks:
+    name: Fireworks
+    material: FIREWORK_STAR
+    price: 1500
+    effect: FIREWORKS
+    permission: ''
+  dragon:
+    name: Dragon Roar
+    material: DRAGON_BREATH
+    price: 3000
+    effect: DRAGON
+    permission: ''
+  storm:
+    name: Lightning Storm
+    material: TRIDENT
+    price: 2500
+    effect: LIGHTNING
+    permission: ''

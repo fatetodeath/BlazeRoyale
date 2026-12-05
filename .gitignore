@@ -1,0 +1,17 @@
+# build output
+/target/
+*.log
+
+# local tooling / scratch
+_pristine/
+*.ps1
+cp.txt
+Autofix.java
+*.class
+
+# editors
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

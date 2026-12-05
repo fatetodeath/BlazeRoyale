@@ -1,0 +1,205 @@
+titles:
+  countdown: ''
+  countdown-subtitle: '<gray>{series} Game {game} Starting In: <white>{seconds}s'
+  purge-intro:
+    - '<white>Hello Everyone!'
+    - '<white>This isn''t a normal purge.'
+  purge-reveal: '<#AA0000>The Devourer'
+  purge-reveal-subtitle: '<gray>Deemed {player} unworthy.'
+  purge-outro: '<#55FF55><b>GOOD LUCK!'
+  purge-outro-subtitle: '<gray>You''ll need it...'
+  loading: '<#FF55FF><b>LOADING DATA...'
+  loading-subtitle: '<gray>Please wait a moment.'
+  team-select: ''
+  team-select-subtitle: '<gray>Find A Teammate: <white>{seconds}s'
+  solo-select: ''
+  solo-select-subtitle: '<gray>Starting In: <white>{seconds}s'
+  mode-reveal-team: '<#AAAAAA>Find your teammates...'
+  mode-reveal-solo: '<#AAAAAA>On your own this round...'
+  preparing: '<wordmark:title>'
+  preparing-subtitle: ''
+  preparing-arena: '<#FFAA00><b>{event}'
+  preparing-arena-subtitle: '<#AAAAAA>Kit: {kit}'
+  fight-countdown: '<#FFAA00>{seconds}'
+  fight-countdown-subtitle: '<#FFFF55>Get ready!'
+  fight-symbol: '⚔'
+  fight-inner: ' FIGHT! '
+  bus: '<#FFAA00>Dragon Ride'
+  bus-subtitle: '<#AAAAAA>Sneak to jump...'
+  zone: '<#FF55FF>Storm Closing'
+  zone-subtitle: '<#AAAAAA>Radius {radius}'
+  refill: '<#FFAA00>Chests Refilled'
+  refill-subtitle: '<#AAAAAA>Every chest restocked'
+  airdrop: '<#AA55FF>Loot Drop'
+  airdrop-subtitle: '<#AAAAAA>{poi}'
+  died: '<#AE0000>You Died!'
+  died-subtitle: '<#AAAAAA>Placed {place}'
+  died-reboot-subtitle: '<#AAAAAA>Waiting for a reboot...'
+  team-out: '<#AE0000>Eliminated'
+  team-out-subtitle: '<#AAAAAA>Placed {place}'
+  rebooted: '<#FFAA00>Rebooted'
+  rebooted-subtitle: '<#AAAAAA>Back in the fight...'
+  scrambled: '<#AE0000>Scrambled'
+  scrambled-subtitle: '<#AAAAAA>Hotbar shuffled'
+  victory-symbol: '🏆'
+  victory-inner: ' VICTORY '
+  defeat: '<#AE0000>DEFEAT'
+  result-subtitle: '<#AAAAAA>Winner: {team}'
+  no-winner: '<#AAAAAA>No winner'
+  elo: '<white><b>ELO UPDATE!'
+  elo-subtitle: '<gray>ELO Change: <#FF55FF>{change}'
+  welcome: '<wordmark:title>'
+  welcome-subtitle: '{status}'
+
+hud:
+  xp-gained: '<#8DFB08>+{gained} XP <dark_gray>▸ <white>Level {level} <gray>{progress}/{needed} XP'
+  lobby-actionbar: '<white>Want to play in our games? Join <yellow><small>{discord}'
+  outside-border: '<#FF0000><b>OUTSIDE BORDER'
+  thanked-dragon: '<white>{player} <gray>has thanked the dragon'
+  rating-positive: '<green>+{rating}'
+  rating-negative: '<red>{rating}'
+  rating-zero: '<gray>{rating}'
+  sidebar:
+    title: '<#FF55FF><small>{logo}'
+    lobby:
+      - ''
+      - ' <icon:alive> <white>Online: <green>{online}'
+      - ''
+      - ' <icon:level> <white>Level: <#FFAA00>{level}<icon:star> <gray>{xp_progress}/{xp_needed}'
+      - ' <icon:coins> <white>Coins: <yellow>{coins}'
+      - ' <icon:star> <white>Rating: <#FF55FF>{rating}'
+      - ' <icon:crown> <white>Wins: <green>{wins}'
+      - ''
+      - ' <#FF55FF>{website}'
+    match:
+      - ''
+      - ' <icon:clock> <white>Time: <yellow>{time}'
+      - ' <icon:alive> <white>Alive: <green>{alive}'
+      - ''
+      - ' <icon:sword> <white>Kills: <gray>{kills}'
+      - ' <icon:skull> <white>Team Kills: <white>{team_kills}'
+      - ''
+      - ' <#FF55FF>{website}'
+    team-header: ' <white>Team'
+    team-alive: '<green>● <white>{name} <dark_gray>┃ <yellow>{totems}<icon:totem>'
+    team-airborne: '<aqua>● <white>{name} <dark_gray>┃ <yellow>{totems}<icon:totem>'
+    team-down: '<gold>♻ <gray>{name}'
+    team-dead: '<red>✖ <gray>{name}'
+    solo-line: '<white>Totems <yellow>{totems}<icon:totem>'
+  tab:
+    header:
+      - ''
+      - '{wordmark}'
+      - ''
+      - '<white>{online} playing'
+      - '<white>⏺ Teammate: {teammate}'
+      - ''
+      - '{map}'
+    footer-lobby:
+      - ''
+      - '<#FF55FF>♦ <white>Discord'
+      - '<#FF55FF>{discord}'
+      - ''
+    footer-match:
+      - ''
+      - '<white>{alive}/{total} alive'
+      - ''
+      - '<#FF55FF>♦ <white>Discord'
+      - '<#FF55FF>{discord}'
+      - ''
+    entry: '<badge:{badge}> <white>{name}'
+    score-lobby: '{ping}'
+    score-match: '<white>{totems}  {ping}'
+    no-teammate: None
+  nametag:
+    prefix: '<badge:{badge}> '
+    suffix-lobby: ' <tier:{tier}>'
+    suffix-match: ' <tier:{tier}>'
+  chest-hologram:
+    tier-1:
+      - '<#AAAAAA>★'
+    tier-2:
+      - '<#00AAAA>★★'
+    tier-3:
+      - '<#FFD138>★★★'
+    airdrop:
+      - '<#FF55FF><b>AIR DROP'
+
+chat:
+  format: '<tier:{tier}> <badge:{badge}> <white>{name}</white> <dark_gray>»</dark_gray> <gray>{message}'
+  team-format: '<#00C1FF><b>TEAM</b></#00C1FF> <white>{name}</white> <dark_gray>»</dark_gray> <#9EE8FF>{message}'
+  spectator-format: '<dark_gray>[<gray>SPEC</gray>]</dark_gray> <gray>{name}</gray> <dark_gray>»</dark_gray> <gray>{message}'
+  join: '<dark_gray>[<#8DFB08>+</#8DFB08>]</dark_gray> <gray>{name}'
+  quit: '<dark_gray>[<#FF0000>-</#FF0000>]</dark_gray> <gray>{name}'
+
+announcements:
+  - '<gray>Want to play in our events? Join <#FF55FF>{discord}</#FF55FF>.'
+  - '<gray>Talk to the <#FF55FF>Play</#FF55FF> NPC to join or watch the next game.'
+  - '<gray>Team chat in duos and squads: start your message with <white>@</white>.'
+  - '<gray>New hats every day in the <#FF55FF>/shop</#FF55FF>.'
+  - '<gray>Check anyone''s stats with <white>/stats</white>.'
+  - '<gray>Team up with <white>/team invite</white> or shift and hit a player in the lobby.'
+
+motd:
+  line-1: '<gradient:#FF55FF:#A855F7><b>CRYSTAL ROYALE</b></gradient> <dark_gray>┃</dark_gray> <gray>Battle Royale Events'
+  line-2: '{status}'
+
+lobby:
+  status:
+    idle: '<gray>Next event soon'
+    countdown: '<gray>Starts in <#FF55FF>{time}'
+    purging: '<gray>Picking players'
+    team-select: '<gray>Teams lock in <#FF55FF>{time}'
+    preparing: '<gray>Starting now'
+    running: '<#FF55FF>{alive}</#FF55FF> <gray>alive'
+    ending: '<gray>Game over'
+  stats:
+    wins: Wins
+    kills: Kills
+    rating: Rating
+    games: Games
+    reboots: Reboots
+    coins: Coins
+    deaths: Deaths
+    xp: XP
+  npcs:
+    play:
+      - '<#FF55FF>Play'
+      - '{status}'
+      - '<#FFF176>Click to play'
+    cosmetics:
+      - '<#B07CFF>Cosmetics'
+      - '<#FFF176>Click to browse'
+    stats:
+      - '<#FFAA55>Stats'
+      - '<#FFF176>Click to view'
+    team:
+      - '<#FF5693>Team'
+      - '<#FFF176>Click to team up'
+    vote:
+      - '<#FFAA55>Vote'
+      - '<#FFF176>Click to vote'
+    host:
+      - '<#FFAA55>Host Event'
+      - '<#FFF176>Click to host'
+    command:
+      - '<#FF55FF>NPC'
+    top:
+      - '<#FFD85E>#{position}'
+      - '<white>{name}'
+      - '<gray>{stat}: <white>{value}'
+    top-empty:
+      - '<#FFD85E>#{position}'
+      - '<dark_gray>Nobody yet'
+  holograms:
+    text-default:
+      - '<#FF55FF>New Hologram'
+      - '<white>Edit its lines in lobby.yml'
+    top:
+      title: '<#FF55FF>{stat} Leaderboard'
+      row: '<white>#{position} | {name}: {value}'
+      empty: '<gray>#{position} | ...'
+      page: '<dark_gray>■'
+      page-current: '<#FF55FF>■'
+      footer:
+        - '<gray>Updates every minute'

@@ -1,0 +1,217 @@
+feather-boost:
+  enabled: true
+  material: FEATHER
+  name: '&#E8F6FFFeather Boost'
+  lore:
+    - '&7Launches you the way you look.'
+    - ''
+    - '&#FFF176Right-click to boost'
+  custom-model-data: 0
+  item-model: ''
+  power: 1.7
+  lift: 0.45
+  cooldown: 6
+  fall-protection: 5
+
+switcher-egg:
+  enabled: true
+  material: EGG
+  name: '&#FFE27ASwitcher Egg'
+  lore:
+    - '&7Hit a player to swap places with them.'
+    - ''
+    - '&#FFF176Right-click to throw'
+  custom-model-data: 0
+  item-model: ''
+  cooldown: 15
+
+portafort:
+  enabled: true
+  material: BRICK
+  name: '&#B07CFFPortafort'
+  lore:
+    - '&7Surrounds your feet with obsidian'
+    - '&7and covers your head from anchors.'
+    - '&7Lasts &f{duration}s&7.'
+    - ''
+    - '&#FFF176Right-click to deploy'
+  custom-model-data: 0
+  item-model: ''
+  block: OBSIDIAN
+  duration: 12
+  cooldown: 20
+  shape:
+    - '0,-1,0'
+    - '1,0,0'
+    - '-1,0,0'
+    - '0,0,1'
+    - '0,0,-1'
+    - '0,2,0'
+
+launch-pad:
+  enabled: true
+  material: HEAVY_WEIGHTED_PRESSURE_PLATE
+  name: '&#8DFB08Launch Pad'
+  lore:
+    - '&7Place it and step on it to fly up.'
+    - '&7You glide back down after the launch.'
+    - ''
+    - '&#FFF176Place to deploy'
+  custom-model-data: 0
+  item-model: ''
+  power: 1.8
+  forward: 1.4
+  glide: true
+  cooldown: 10
+
+anti-pearl-stick:
+  enabled: true
+  material: STICK
+  name: '&#FF5E5EAnti-Pearl Stick'
+  lore:
+    - '&7Hit a player to disable their'
+    - '&7ender pearls for &f{duration}s&7.'
+    - ''
+    - '&#FFF176Hit to use'
+  custom-model-data: 0
+  item-model: ''
+  duration: 5
+  uses: 1
+  cooldown: 0
+
+armor-upgrade:
+  enabled: true
+  material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+  name: '&#00C1FFArmor Upgrade'
+  lore:
+    - '&7Upgrades one piece of your armor.'
+    - ''
+    - '&#FFF176Right-click to upgrade'
+  custom-model-data: 0
+  item-model: ''
+
+sharpness-book:
+  enabled: true
+  material: ENCHANTED_BOOK
+  name: '&#9660FFSharpness Book'
+  lore:
+    - '&7Adds &f+1 Sharpness &7to your sword.'
+    - '&7Stacks up to &fSharpness {max}&7.'
+    - ''
+    - '&#FFF176Right-click to apply'
+  custom-model-data: 0
+  item-model: ''
+
+protection-book:
+  enabled: true
+  material: ENCHANTED_BOOK
+  name: '&#9660FFProtection Book'
+  lore:
+    - '&7Adds &f+1 Protection &7to your equipped armor.'
+    - '&7Stacks up to &fProtection {max-protection}&7.'
+    - ''
+    - '&#FFF176Right-click to apply'
+  custom-model-data: 0
+  item-model: ''
+
+totem-bundle:
+  enabled: true
+  material: PAPER
+  name: '&#FFAA00Totem Bundle'
+  lore:
+    - '&7Opens into &f{amount} Totems of Undying&7.'
+    - '&7Totems that do not fit drop at your feet.'
+    - ''
+    - '&#FFF176Pick up to open'
+  amount: '3'
+  custom-model-data: 0
+  item-model: ''
+
+speed-boost:
+  enabled: true
+  material: SUGAR
+  name: '&#55FFFFSpeed IV'
+  lore:
+    - '&7Gives &fSpeed IV &7for &f{duration}s&7.'
+    - ''
+    - '&#FFF176Right-click to sprint'
+  custom-model-data: 0
+  item-model: ''
+  amplifier: 3
+  duration: 10
+  uses: 1
+  cooldown: 0
+
+gravity-grenade:
+  enabled: true
+  material: SLIME_BALL
+  name: '&#7CFF6BGravity Grenade'
+  lore:
+    - '&7Launches everyone within &f{radius} blocks'
+    - '&7of the impact into the air, you too.'
+    - ''
+    - '&#FFF176Right-click to throw'
+  custom-model-data: 0
+  item-model: ''
+  radius: 5
+  power: 1.6
+  affect-team: false
+  cooldown: 12
+
+hotbar-scrambler:
+  enabled: true
+  material: CROSSBOW
+  name: '&#FF0053Hotbar Scrambler'
+  lore:
+    - '&7Shoot a player to shuffle their hotbar.'
+    - ''
+    - '&#FFF176Right-click to shoot'
+  custom-model-data: 0
+  item-model: ''
+  cooldown: 15
+  speed: 3.2
+
+fireball:
+  enabled: true
+  material: FIRE_CHARGE
+  name: '&#FF6A00Fireball'
+  lore:
+    - '&7Launches an exploding fireball'
+    - '&7that blasts players high into the air.'
+    - ''
+    - '&#FFF176Right-click to throw'
+  custom-model-data: 0
+  item-model: ''
+  speed: 1.2
+  power: 2.0
+  fire: false
+  break-blocks: true
+  radius: 6
+  knockback: 2.2
+  lift: 1.5
+  damage: 8
+  cooldown: 5
+
+reboot-card:
+  enabled: true
+  material: PAPER
+  name: '&#00C1FFReboot Card'
+  lore:
+    - '&7Belongs to &f{player}&7.'
+    - '&7Bring it to a reboot van.'
+    - ''
+    - '&#FFF176Right-click a van to reboot'
+  custom-model-data: 0
+  item-model: ''
+
+head:
+  enabled: true
+  material: PLAYER_HEAD
+  name: '&#FC1F1F{player}''s Head'
+  lore:
+    - '&7Holds totems, crystals, obsidian,'
+    - '&7anchors, pearls and gapples.'
+    - ''
+    - '&#FFF176Right-click to open'
+  custom-model-data: 0
+  item-model: 'royale:big_head'

@@ -1,0 +1,97 @@
+name: BlazeRoyale
+version: '1.2.0'
+main: lol.blazez.royale.RoyalePlugin
+api-version: '1.21'
+author: BlazeZ
+description: Crystal PvP battle royale with a dragon drop, a closing circle, tiered loot, airdrops, custom items and reboot vans.
+softdepend:
+  - PlaceholderAPI
+  - Multiverse-Core
+  - FastAsyncWorldEdit
+  - floodgate
+  - WorldEdit
+  - ItemsAdder
+permissions:
+  royale.chat.manage:
+    description: Pause, clear and announce in chat with /royale chat.
+    default: op
+  royale.duel:
+    description: Challenge other players with /duel.
+    default: true
+  royale.host:
+    description: Host, force start and stop royale games.
+    default: op
+  royale.staff:
+    description: Join live matches as a spectator, cycle through players and open the staff menu.
+    default: op
+    children:
+      royale.spectate.any: true
+      royale.chat.bypass: true
+  royale.staff.admin:
+    description: Use the match admin menu while spectating.
+    default: op
+    children:
+      royale.staff: true
+  royale.spectate.any:
+    description: Spectate any player, not only teammates.
+    default: false
+  royale.chat.bypass:
+    description: Chat to active players while spectating or in the lobby during a match.
+    default: false
+  royale.admin:
+    description: Set up maps, the lobby, give items, manage coins and reload.
+    default: op
+    children:
+      royale.staff.admin: true
+      royale.host: true
+      royale.bypass: true
+      royale.purge.bypass: true
+      royale.disguise: true
+  royale.disguise:
+    description: Use /disguise to play under a fake name and a default skin.
+    default: op
+  royale.bypass:
+    description: Build in the lobby and use any command during a match.
+    default: op
+  royale.chat.color:
+    description: Use & color codes in chat.
+    default: op
+  royale.lobby.elytra:
+    description: Get the lobby glider without a rank.
+    default: false
+  royale.purge.bypass:
+    description: Never removed by the player purge.
+    default: false
+  royale.badge.owner:
+    description: Shows the OWNER badge in tab and above the name.
+    default: false
+  royale.badge.admin:
+    description: Shows the ADMIN badge.
+    default: false
+  royale.badge.dev:
+    description: Shows the DEV badge.
+    default: false
+  royale.badge.mod:
+    description: Shows the MOD badge.
+    default: false
+  royale.badge.staff:
+    description: Shows the STAFF badge.
+    default: false
+  royale.badge.helper:
+    description: Shows the HELPER badge.
+    default: false
+  royale.badge.builder:
+    description: Shows the BUILDER badge.
+    default: false
+  royale.badge.media:
+    description: Shows the MEDIA badge.
+    default: false
+  royale.badge.elite:
+    description: Shows the ELITE badge.
+    default: false
+  royale.badge.mvp:
+    description: Shows the MVP badge.
+    default: false
+  royale.badge.vip:
+    description: Shows the VIP badge.
+    default: false

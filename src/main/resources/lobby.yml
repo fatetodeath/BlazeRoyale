@@ -1,0 +1,9 @@
+look-range: 8.0
+nameplate-scale: 1.0
+dragon:
+  enabled: true
+  radius: 58.0
+  height: 31.0
+  lap-seconds: 45.0
+npcs: {}
+holograms: {}

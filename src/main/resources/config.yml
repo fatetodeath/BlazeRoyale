@@ -1,0 +1,1202 @@
+branding:
+  logo: 'CRYSTAL ROYALE'
+  wordmark: stacked
+  discord: 'DISCORD.GG/BLAZESTUDIO'
+  website: 'blazez.lol'
+  series: 'Royale'
+
+resource-pack:
+  enabled: true
+  send-on: join
+  provider: plugin
+  url: 'https://raw.githubusercontent.com/BlazeZStudio/BlazeRoyale-pack/main/BlazeRoyale-pack.zip'
+  required: true
+  prompt: '&fThis server uses a resource pack for the event HUD, the storm and the hats.'
+  self-host:
+    enabled: true
+    bind: 0.0.0.0
+    port: 8164
+    public-address: ''
+
+panel:
+  enabled: true
+  url: 'https://portal.blazez.lol/api/blazeroyale/agent/report'
+  interval-seconds: 15
+  server-name: 'BlazeRoyale server'
+
+settings:
+  match-world-name: royale_match
+  default-mode: mystery
+  default-countdown: 15
+  min-players: 2
+  max-players: 100
+  end-delay: 12
+  hub-server: ''
+  send-to-hub-after-game: false
+  hunger: true
+  friendly-fire: false
+  drop-items-on-death: true
+  late-join-spectate: true
+  return-to-lobby-on-elimination: true
+  return-delay: 3
+  allowed-commands-in-match:
+    - royale
+    - br
+    - msg
+    - tell
+    - w
+    - r
+    - discord
+    - store
+    - buy
+    - stats
+    - ping
+  lobby:
+    gamemode: ADVENTURE
+    void-y: -10
+    items:
+      enabled: true
+      team-slot: 0
+      launch-slot: 0
+      vote-slot: 5
+      shop-slot: 4
+      host-slot: 6
+      stats-slot: 8
+    launch:
+      power: 1.7
+      lift: 0.45
+      cooldown: 5
+
+modes:
+  solo:
+    enabled: true
+    name: Solo
+    team-size: 1
+  duos:
+    enabled: true
+    name: Duos
+    team-size: 2
+  trios:
+    enabled: true
+    name: Trios
+    team-size: 3
+  squads:
+    enabled: true
+    name: Squads
+    team-size: 4
+  mystery:
+    enabled: true
+    name: Mystery
+    team-size: 4
+    pool:
+      - solo
+      - duos
+      - squads
+
+events:
+  royale:
+    name: Crystal Royale
+    type: ROYALE
+    icon: END_CRYSTAL
+    accent: FF55FF
+  cpvp:
+    name: Crystal PvP
+    type: ARENA
+    icon: RESPAWN_ANCHOR
+    accent: B44CFF
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: true
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 60
+        shrink: 90
+        radius: 55%
+        damage: 2
+      - wait: 45
+        shrink: 75
+        radius: 25%
+        damage: 3
+      - wait: 30
+        shrink: 60
+        radius: 8%
+        damage: 5
+      - wait: 20
+        shrink: 40
+        radius: 0
+        damage: 8
+  sword:
+    name: Sword
+    type: ARENA
+    icon: NETHERITE_SWORD
+    accent: 00C1FF
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: false
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 45
+        shrink: 60
+        radius: 50%
+        damage: 2
+      - wait: 30
+        shrink: 45
+        radius: 20%
+        damage: 3
+      - wait: 20
+        shrink: 30
+        radius: 0
+        damage: 6
+  nethpot:
+    name: NethPot
+    type: ARENA
+    icon: SPLASH_POTION
+    accent: FF5555
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: false
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 60
+        shrink: 75
+        radius: 50%
+        damage: 2
+      - wait: 40
+        shrink: 60
+        radius: 20%
+        damage: 3
+      - wait: 25
+        shrink: 40
+        radius: 0
+        damage: 6
+  axe:
+    name: Axe
+    type: ARENA
+    icon: DIAMOND_AXE
+    accent: 55FFFF
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: false
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 45
+        shrink: 60
+        radius: 50%
+        damage: 2
+      - wait: 30
+        shrink: 45
+        radius: 20%
+        damage: 3
+      - wait: 20
+        shrink: 30
+        radius: 0
+        damage: 6
+  mace:
+    name: Mace
+    type: ARENA
+    icon: MACE
+    accent: FFAA00
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: false
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 45
+        shrink: 60
+        radius: 50%
+        damage: 2
+      - wait: 30
+        shrink: 45
+        radius: 20%
+        damage: 3
+      - wait: 20
+        shrink: 30
+        radius: 0
+        damage: 6
+  spear:
+    name: Spear
+    type: ARENA
+    icon: NETHERITE_SPEAR
+    accent: 8DFB08
+    freeze-seconds: 5
+    grace-seconds: 0
+    drop-items: false
+    heads: false
+    ranked: false
+    zone-phases:
+      - wait: 45
+        shrink: 60
+        radius: 50%
+        damage: 2
+      - wait: 30
+        shrink: 45
+        radius: 20%
+        damage: 3
+      - wait: 20
+        shrink: 30
+        radius: 0
+        damage: 6
+
+voting:
+  name: 'Event'
+  map-name: 'a random map'
+  event-closes-at: 60
+  mode-closes-at: 120
+  kit-closes-at: 15
+  modes:
+    - solo
+    - duos
+    - trios
+    - squads
+
+arena:
+  scatter-spread: 0.7
+  zone-scaling:
+    enabled: true
+    base-players: 2
+    per-player: 0.08
+    max-multiplier: 3.0
+
+countdown:
+  display: TITLE
+  title-at:
+    - 900
+    - 600
+    - 300
+    - 120
+    - 60
+    - 30
+    - 15
+    - 10
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+  skip-to: 10
+  announce:
+    - 900
+    - 600
+    - 300
+    - 120
+    - 60
+    - 30
+    - 10
+
+purge:
+  enabled: true
+  action: SPECTATE
+  intro-seconds: 3
+  reveal-interval-ticks: 5
+  max-seconds: 45
+  outro-seconds: 3
+  pity-bonus: 2
+  default-weight: 1
+  weights:
+    - 'royale.priority.elite:6'
+    - 'royale.priority.mvp:4'
+    - 'royale.priority.vip:2'
+
+teams:
+  select-seconds: 300
+  solo-seconds: 10
+  loading-seconds: 2
+  auto-fill: true
+  invite-expire: 60
+  show-enemy-nametags: true
+
+bus:
+  vehicle: DRAGON
+  logo-seconds: 3
+  jump-item: false
+  height: 190
+  speed: 1.3
+  seats-per-vehicle: 12
+  seat-height: auto
+  seat-spacing: auto
+  formation-spacing: 26
+  jump-delay: 3
+  silent: true
+  drop-style: GLIDE
+  glide-seconds: 60
+  hide-riders: true
+
+zone:
+  storm-overlay: true
+  damage-interval: 20
+  final-damage: 8
+  min-shift: 0.5
+  wall:
+    enabled: true
+    block: PINK_STAINED_GLASS
+    still-block: WHITE_STAINED_GLASS
+    panel-width: 2
+    max-distance: 0
+    thickness: 0.2
+  phases:
+    - wait: 120
+      shrink: 180
+      radius: 65%
+      damage: 1.5
+    - wait: 90
+      shrink: 135
+      radius: 42%
+      damage: 2
+    - wait: 75
+      shrink: 110
+      radius: 26%
+      damage: 3
+    - wait: 60
+      shrink: 90
+      radius: 15%
+      damage: 4
+  endgame:
+    enabled: true
+    moves: 7
+    wait: 0
+    shrink: 40
+    scale: 0.7
+    drift: 1.3
+    turn: 35
+    max-speed: 4.0
+    damage: 8
+chests:
+  random:
+    count: 450
+    per-poi: 20
+    spread: 0.92
+  refill-times:
+    - 720
+  random-tiers:
+    - '1:60'
+    - '2:30'
+    - '3:10'
+  scan-blocks:
+    - 'CHEST:0'
+    - 'BARREL:2'
+    - 'TRAPPED_CHEST:3'
+  replace-vanilla-loot: true
+  remove-empty: true
+  keep-open: true
+  hologram:
+    enabled: true
+    distance: 48
+    height: 1.5
+    scale: 1.25
+
+airdrops:
+  enabled: true
+  count: 3
+  first: '300-420'
+  interval: '240-330'
+  pois-only: true
+  per-drop: 2
+  fall-height: 60
+  fall-seconds: 14
+  block: BARREL
+
+decay:
+  enabled: true
+  seconds: 30
+  crystals: true
+  blocks:
+    - OBSIDIAN
+    - CRYING_OBSIDIAN
+    - GLOWSTONE
+    - RESPAWN_ANCHOR
+
+ender-pearl-cooldown: 10
+
+item-cooldowns:
+  GOLDEN_APPLE: 0
+  ENCHANTED_GOLDEN_APPLE: 0
+  WIND_CHARGE: 0
+  FIREWORK_ROCKET: 0
+  SNOWBALL: 0
+
+loadout:
+  start: kit
+  armor-tiers:
+    - IRON
+    - DIAMOND
+    - NETHERITE
+  upgrade-order:
+    - BOOTS
+    - LEGGINGS
+    - CHESTPLATE
+  kills-per-upgrade: 1
+  trim:
+    material: redstone
+    pattern: sentry
+  unbreakable: true
+  armor-enchants:
+    - 'protection:4'
+  leggings-enchants:
+    - 'blast_protection:4'
+  max-protection: 5
+  sword:
+    material: DIAMOND_SWORD
+    enchants: []
+    max-sharpness: 7
+  items-soulbound: true
+  items:
+    - 'DIAMOND_PICKAXE:1:efficiency=5'
+    - 'COOKED_BEEF:16'
+    - 'GOLDEN_APPLE:11'
+    - 'TOTEM_OF_UNDYING:1'
+    - 'OBSIDIAN:8'
+    - 'END_CRYSTAL:8'
+  offhand: 'TOTEM_OF_UNDYING:1'
+  default-hat: royale-cap
+  hat-armor:
+    enabled: true
+    armor: 3
+    toughness: 3
+    knockback-resistance: 0.1
+    enchants:
+      - 'protection:4'
+  effects: []
+
+crystals:
+  fast-break: true
+
+hat-shop:
+  size: 5
+  timezone: UTC
+
+reboot:
+  enabled: true
+  card-expire: 90
+  channel-seconds: 5
+  van-cooldown: 120
+  disable-after-phase: 5
+  respawn-height: 32
+  keep-armor: false
+  zone:
+    radius: 5
+    block: LIGHT_BLUE_WOOL
+  card-name: '&#00C1FF&l♻ {player}'
+  channel-bar: '&#00C1FFRebooting {bar} &7{time}s'
+  hint-bar: '&#00C1FFHold shift to reboot your teammate'
+  cooldown-bar: '&cThis van is ready in &f{time}'
+  hologram:
+    title: '&#00C1FF&lREBOOT VAN'
+    ready: '&fHold shift inside with a card'
+    cooldown: '&7Ready in &f{time}'
+    offline: '&cOffline'
+
+heads:
+  enabled: true
+  effects: []
+  items:
+    - 'TOTEM_OF_UNDYING:4'
+    - 'END_CRYSTAL:16'
+    - 'OBSIDIAN:16'
+    - 'RESPAWN_ANCHOR:8'
+    - 'GLOWSTONE:8'
+    - 'ENDER_PEARL:4'
+    - 'GOLDEN_APPLE:4'
+
+coins:
+  participation: 5
+  kill: 10
+  reboot: 15
+  win: 100
+  placements:
+    - '2:60'
+    - '3:40'
+    - '5:25'
+    - '10:10'
+
+ranking:
+  enabled: true
+  kill-points: 5
+  placements:
+    - '1:60'
+    - '2:40'
+    - '3:30'
+    - '5:20'
+    - '10:10'
+  ranks:
+    - name: F
+      tier: f
+      color: '#5D6068'
+      rating: -100000
+      entry-cost: 5
+    - name: E
+      tier: e
+      color: '#8A8A8A'
+      rating: -250
+      entry-cost: 5
+    - name: D
+      tier: d
+      color: '#3CB043'
+      rating: 0
+      entry-cost: 10
+    - name: C
+      tier: c
+      color: '#2F6BEA'
+      rating: 250
+      entry-cost: 14
+    - name: B
+      tier: b
+      color: '#9B4DFF'
+      rating: 600
+      entry-cost: 18
+    - name: A
+      tier: a
+      color: '#F28C28'
+      rating: 1100
+      entry-cost: 22
+    - name: S
+      tier: s
+      color: '#E3262E'
+      rating: 1800
+      entry-cost: 26
+
+levels:
+  show-as-xp-level: true
+  xp-per-level: 1000
+  xp:
+    kill: 100
+    game: 50
+    win: 500
+    reboot: 50
+    placements:
+      - '2:300'
+      - '3:200'
+      - '5:150'
+      - '10:100'
+
+badges:
+  ranks:
+    - 'royale.badge.owner:owner'
+    - 'royale.badge.admin:admin'
+    - 'royale.badge.dev:dev'
+    - 'royale.badge.mod:mod'
+    - 'royale.badge.staff:staff'
+    - 'royale.badge.helper:helper'
+    - 'royale.badge.builder:builder'
+    - 'royale.badge.host:host'
+    - 'royale.badge.media:media'
+    - 'royale.badge.elite:elite'
+    - 'royale.badge.mvp:blue'
+    - 'royale.badge.vip:green'
+  verified: blue
+  default: none
+
+rewards:
+  win-commands: []
+  kill-commands: []
+  cosmetics:
+    - 'all:hats:purple-headband'
+    - '15:hats:pink-beanie'
+    - '1:hats:crown'
+
+database:
+  type: SQLITE
+  host: localhost
+  port: 3306
+  name: royale
+  username: root
+  password: ''
+  table: royale_players
+
+map-art:
+  auto-build: true
+  auto-build-max-radius: 300
+
+hud:
+  date-format: 'M/d/yyyy'
+  locator-bar: true
+  zone-wait: 'Closes {time}'
+  zone-shrink: 'Closing {time}'
+  zone-final: Final
+  status:
+    idle: Waiting
+    countdown: '{time}'
+    purging: Purge
+    team-select: 'Teams {time}'
+    preparing: Starting
+    running: In game
+    ending: Ending
+  scoreboard:
+    enabled: true
+  bossbar:
+    enabled: false
+    color: PINK
+    countdown: '&f{event} starts in &d{time}'
+    team-select: '&fPick your team &d{time}'
+    preparing: '&fPreparing the map'
+    bus: '&fDragon Ride &8┃ &7Sneak to jump, or &f/royale jump'
+    zone-wait: '&fZone closes in &d{time} &8┃ &f{alive} alive'
+    zone-shrink: '&fZone closing &d{time} &8┃ &f{alive} alive'
+    zone-final: '&fFinal zone &8┃ &f{alive} alive'
+  tab:
+    enabled: true
+    team-only-in-match: true
+    show-landed: true
+  minimap:
+    enabled: false
+    columns: 9
+    rows: 5
+    blocks-per-cell: 10
+  tab-map:
+    enabled: true
+    size: 30
+    chat-size: 20
+    update-ticks: 4
+  corner:
+    enabled: true
+    minimap: true
+    team-list: true
+    stats: true
+    blocks-per-cell: 4
+    update-ticks: 10
+    smooth-ticks: 2
+
+discord:
+  enabled: false
+  webhook-url: ''
+  username: Blaze Royale
+  avatar-url: ''
+  ping: '@everyone'
+  allowed-mentions:
+    - everyone
+    - roles
+    - users
+  timestamp: true
+  thumbnail-url: ''
+  image-url: ''
+  author:
+    name: 'CRYSTAL ROYALE'
+    url: ''
+    icon-url: ''
+  footer:
+    text: '{discord}'
+    icon-url: ''
+  minute: minute
+  minutes: minutes
+  second: second
+  seconds: seconds
+  hosted:
+    enabled: true
+    ping: true
+    mention: ''
+    webhook-url: ''
+    content: '{ping}'
+    use-embed: true
+    username: ''
+    avatar-url: ''
+    title: '{event} starting soon'
+    title-url: ''
+    description: 'A **{mode} {event}** on **{map}** starts {countdown}. Hop on and team up.'
+    color: '#A855F7'
+    fields:
+      - name: 'Mode'
+        value: '{mode}'
+        inline: true
+      - name: 'Map'
+        value: '{map}'
+        inline: true
+      - name: 'Starts'
+        value: '{start-time}'
+        inline: true
+  reminder:
+    enabled: true
+    at: 300
+    ping: true
+    mention: ''
+    webhook-url: ''
+    content: '{ping}'
+    use-embed: true
+    username: ''
+    avatar-url: ''
+    title: '{time} left'
+    title-url: ''
+    description: 'The **{mode} {event}** starts {countdown}. Get on now to make the purge.'
+    color: '#FF55FF'
+    fields: []
+  started:
+    enabled: true
+    ping: false
+    mention: ''
+    webhook-url: ''
+    content: '{ping}'
+    use-embed: true
+    username: ''
+    avatar-url: ''
+    title: '{event} has started'
+    title-url: ''
+    description: '**{players}** players in **{teams}** teams are fighting on **{map}**.'
+    color: '#55FF55'
+    fields: []
+  winner:
+    enabled: true
+    ping: false
+    mention: ''
+    webhook-url: ''
+    content: '{ping}'
+    use-embed: true
+    username: ''
+    avatar-url: ''
+    title: 'We have a winner'
+    title-url: ''
+    description: '**{team}** ({players}) won the **{mode} {event}** with **{kills}** kills.'
+    color: '#FFAA00'
+    fields: []
+  cancelled:
+    enabled: false
+    ping: false
+    mention: ''
+    webhook-url: ''
+    content: '{ping}'
+    use-embed: true
+    username: ''
+    avatar-url: ''
+    title: '{event} cancelled'
+    title-url: ''
+    description: 'The **{mode} {event}** was called off. The next one will be announced here.'
+    color: '#FF5555'
+    fields: []
+
+disguise:
+  names: []
+  skins: []
+
+minigame:
+  enabled: false
+  announce-chat: true
+  stay-after-match: false
+  return-delay-seconds: 8
+
+history:
+  keep: 100
+  list-size: 8
+  broadcast-top: 3
+
+duel:
+  event: cpvp
+  countdown-seconds: 30
+  expire-seconds: 60
+
+reconnect:
+  seconds: 120
+
+spectate:
+  teammates-only: true
+
+bots:
+  default-mode: fight
+  max-per-command: 20
+
+chat:
+  filter:
+    enabled: true
+    mode: block
+    censor-char: '*'
+    notify-staff: true
+    spam-delay-ms: 1200
+    block-repeats: true
+    caps:
+      enabled: true
+      min-length: 8
+      max-percent: 70
+    words:
+      - fuck
+      - fucker
+      - fucking
+      - shit
+      - bitch
+      - asshole
+      - cunt
+      - dick
+      - bastard
+      - retard
+      - retarded
+      - nigger
+      - nigga
+      - faggot
+      - fag
+      - slut
+      - whore
+      - kys
+      - ez
+      - trash
+    contains:
+      - faggot
+      - killyourself
+      - kill yourself
+      - fuckyou
+    whitelist: []
+  enabled: true
+  team-prefix: '@'
+  spectators-only-to-spectators: true
+  lobby-isolated: true
+  announcements:
+    enabled: true
+    interval-seconds: 300
+
+motd:
+  enabled: true
+
+links:
+  discord: 'discord.gg/blazestudio'
+  store: ''
+
+schedule:
+  enabled: false
+  timezone: UTC
+  interval-minutes: 0
+  min-online: 0
+  slots:
+    - time: '18:00'
+      days: [MON, TUE, WED, THU, FRI, SAT, SUN]
+      event: royale
+      mode: duos
+      countdown: 15
+    - time: '21:00'
+      days: [FRI, SAT, SUN]
+      event: vote
+      mode: vote
+      countdown: 15
+  times: []
+  events: []
+  modes: []
+  event: royale
+  mode: duos
+  countdown: 15
+  map: ''
+
+messages:
+  prefix: '#FF55FF&lROYALE &7▶ &r'
+  chat-paused: '&cChat is paused right now.'
+  chat-paused-on: '&7Chat is now &cpaused&7.'
+  chat-paused-off: '&7Chat is now &aunpaused&7.'
+  chat-cleared: '&7Chat was cleared by &f{player}&7.'
+  chat-announce: '&#FF55FF&lANNOUNCEMENT &7▶ &f{message}'
+  chat-filter-blocked: '&cWatch your language.'
+  chat-filter-slow: '&cYou are chatting too fast.'
+  chat-filter-repeat: '&cDo not repeat yourself.'
+  chat-filter-alert: '&c{player} &7was filtered&8: &f{message}'
+  scoreboard-on: '&7Scoreboard turned &aon&7.'
+  scoreboard-off: '&7Scoreboard turned &coff&7.'
+  scoreboard-locked: '&cThe scoreboard cannot be toggled here.'
+  schedule-next: '&7Next scheduled event&8: &f{time}'
+  schedule-none: '&7No event is scheduled.'
+  jump-not-riding: '&cYou are not riding the dragon.'
+  jump-too-early: '&cWait a few seconds before jumping.'
+  bus-bedrock-hint: '&fTap to jump off the dragon'
+  no-permission: '&cYou do not have permission to do that.'
+  players-only: '&cOnly players can use this.'
+  unknown-player: '&cThat player is not online.'
+  reloaded: '&aConfig reloaded in &f{time}ms&a.'
+  pack-disabled: '&cThe resource pack is turned off in the config.'
+  pack-itemsadder-missing: '&cItemsAdder is not running on this server.'
+  pack-itemsadder-failed: '&cCould not copy the pack into ItemsAdder: &f{error}&c.'
+  pack-itemsadder-done: '&aThe royale pack is now part of the ItemsAdder pack. ItemsAdder is rebuilding it now.'
+  pack-itemsadder-text-effects: '&7ItemsAdder text effects were turned off so the royale map HUD can draw.'
+  pack-plugin-failed: '&cCould not remove the pack from ItemsAdder: &f{error}&c.'
+  pack-plugin-done: '&aBlazeRoyale sends its own resource pack again.'
+  pack-status-itemsadder: '&7The resource pack is sent by &fItemsAdder&7.'
+  pack-status-url: '&7The resource pack downloads from &f{url}&7.'
+  discord-test-sent: '&7Sent a test &f{event} &7message to Discord.'
+  discord-test-failed: '&cDiscord did not take the message: &f{error}'
+  discord-test-unknown: '&cPick one of: &f{events}&c.'
+  discord-toggled: '&7Discord announcements are now &f{state}&7.'
+  discord-status: '&7Discord is &f{state}&7. Webhook &f{webhook}&7. Events: &f{events}&7.'
+  pack-status-self-host: '&7BlazeRoyale hosts the resource pack on port #FF55FF{port}&7.'
+  pack-status-none: '&cThe resource pack has no host. Use &f/royale pack itemsadder &cor set &fresource-pack.url&c.'
+  spawn-teleported: '&aTeleported to spawn.'
+  spawn-in-game: '&cYou are in a game. Use &f/royale leave &cto quit it.'
+  link-discord: '&7Join our Discord at #FF55FF{link}&7.'
+  link-store: '&7Support the server at #FF55FF{link}&7.'
+  link-hover: '&7Click to open the link.'
+  link-missing: '&cThis link is not set up yet.'
+  npc-play-idle: '&7No event is running right now. Watch #FF55FF{discord} &7for the next one.'
+  npc-play-queued: '&aYou are in the next game. It starts in &f{time}&a.'
+  npc-play-ending: '&7This game is ending. The next one starts soon.'
+  npc-team-closed: '&7Teams open when a duos or squads event is hosted.'
+  npc-top-empty: '&7Nobody holds this spot yet.'
+  npc-unsupported: '&cLobby NPCs need Paper 1.21.9 or newer.'
+  npc-created: '&aPlaced the &f{type} &aNPC &f{id}&a.'
+  npc-removed: '&aRemoved the NPC &f{id}&a.'
+  npc-moved: '&aMoved the NPC &f{id} &ato your location.'
+  npc-skin: '&aThe NPC &f{id} &anow uses the skin &f{skin}&a.'
+  npc-unknown: '&cThere is no NPC called &f{id}&c.'
+  npc-exists: '&cAn NPC called &f{id} &calready exists.'
+  npc-unknown-type: '&cThere is no NPC type called &f{type}&c. Use &f{types}&c.'
+  npc-list-empty: '&7There are no lobby NPCs yet.'
+  npc-list-header: '#FF55FF&lLOBBY NPCS &7▶ &f{count}'
+  npc-list-row: '&7#{n} &8- #FF55FF{id} &8- &f{type} &7at &f{x} {y} {z}'
+  hologram-created: '&aPlaced the &f{type} &ahologram &f{id}&a.'
+  hologram-removed: '&aRemoved the hologram &f{id}&a.'
+  hologram-moved: '&aMoved the hologram &f{id} &ato your location.'
+  hologram-unknown: '&cThere is no hologram called &f{id}&c.'
+  hologram-exists: '&cA hologram called &f{id} &calready exists.'
+  hologram-unknown-type: '&cThere is no hologram type called &f{type}&c. Use &ftext &cor &ftop&c.'
+  hologram-list-empty: '&7There are no lobby holograms yet.'
+  hologram-list-header: '#FF55FF&lLOBBY HOLOGRAMS &7▶ &f{count}'
+  hologram-list-row: '&7#{n} &8- #FF55FF{id} &8- &f{type} &7at &f{x} {y} {z}'
+  lobby-invalid-id: '&cNames can only use a-z, 0-9, - and _.'
+  lobby-set: '&aQueue lobby set to your location.'
+  team-lobby-set: '&aTeam lobby set to your location. Players picked by the purge team up here.'
+  no-lobby: '&cSet the lobby first with &f/royale setlobby&c.'
+  no-maps: '&cCreate a map first with &f/royale map create <name>&c.'
+  unknown-map: '&cThere is no map called &f{map}&c.'
+  unknown-mode: '&cThere is no mode called &f{mode}&c.'
+  already-running: '&cAn event is already hosted.'
+  not-running: '&cNo event is hosted right now.'
+  hosted: '&7A &#FF55FF{mode} {event} &7on &f{map} &7starts in &#FF55FF{time}&7.'
+  hosted-vote: '&7A &#FF55FF{mode} &7event starts in &#FF55FF{time}&7. Vote for the event with &f/royale vote&7.'
+  vote-cast: '&aYou voted for &f{option}&a.'
+  vote-closed: '&cVoting is closed.'
+  vote-none: '&cThere is nothing to vote on right now.'
+  vote-mode-picked: '&7The players picked &#FF55FF{mode} &7with &f{votes} &7votes.'
+  duel-usage-header: '&r'
+  duel-busy: '&cAn event is already running.'
+  duel-self: '&cYou cannot duel yourself.'
+  duel-none: '&cYou have no duel challenge right now.'
+  duel-sent: '&7You challenged &f{player} &7to a &#FF55FF{mode} &7duel.'
+  duel-received: '&f{player} &7challenged you to a &#FF55FF{mode} &7duel. &a&l[ACCEPT]'
+  duel-hover: '&7Click to accept the duel from &f{player}&7.'
+  duel-accepted: '&f{player} &aaccepted your duel.'
+  duel-started: '&aThe duel with &f{player} &astarts soon. Invite teammates with /team invite.'
+  duel-denied: '&f{player} &cdenied your duel.'
+  duel-denied-self: '&7You denied the duel.'
+  duel-cancelled: '&7Your duel challenge was cancelled.'
+  result-board-line: '&7{place} &8▸ &#FF55FF#{team} &8- &f{players} &7({kills} kills)'
+  history-empty: '&cNo matches were played yet.'
+  history-unknown: '&cThat match does not exist.'
+  history-exported: '&aSaved the results to &f{file}&a.'
+  history-header: '#FF55FF&lMATCH HISTORY &7▶ &fLatest matches'
+  history-line: '&7#{id} &8- &#FF55FF{event} {mode} &8- &f{winner} &7({date})'
+  history-detail-header: '#FF55FF&lMATCH #{id} &7▶ &f{event} {mode} on {map} &7({date})'
+  history-detail-line: '&7{place} &8▸ &#FF55FF#{team} &8- &f{players} &7({kills} kills)'
+  minigame-announce: '&7A &#FF55FF{event} &7({mode}) is opening.'
+  minigame-button: '&a&l[JOIN BATTLE ROYALE]'
+  minigame-hover: '&7Click to join. Your items come back when you leave.'
+  minigame-joined: '&aYou joined the event. Your items are saved and come back when you leave.'
+  minigame-left: '&7You left the event. Your items are back.'
+  minigame-already: '&cYou are already in the event.'
+  minigame-not-in: '&cYou are not in the event.'
+  minigame-failed: '&cCould not save your items, so you were not moved.'
+  minimap-none: '&cThe match map is not ready right now.'
+  vote-event-picked: '&7The players picked &#FF55FF{event} &7on &f{map}&7.'
+  vote-kit-open: '&7Vote for the &f{event} &7kit with &#FF55FF/royale vote&7.'
+  vote-kit-picked: '&7The kit is &#FF55FF{kit}&7.'
+  unknown-event: '&cThere is no event called &f{event}&c.'
+  unknown-kit: '&cThere is no kit called &f{kit}&c.'
+  no-maps-event: '&cNo map can run &f{event}&c. Allow it with &f/royale map events&c.'
+  no-kits-event: '&f{event} &chas no kits. Save one with &f/royale kit save&c.'
+  map-unsupported: '&f{map} &ccannot run &f{event}&c.'
+  kit-saved: '&aSaved your inventory as kit &f{kit} &afor &f{event}&a.'
+  kit-given: '&aGave kit &f{kit} &ato &f{player}&a.'
+  kit-deleted: '&aDeleted kit &f{kit}&a.'
+  kit-list-header: '#FF55FF&lKITS &7▶ &f{count}'
+  kit-list-row: '&7#{n} &8- #FF55FF{kit} &7{events}'
+  picker-hint: '&7Click the map wall to pick where you drop. Skip it to ride the bus.'
+  picker-set: '&7Drop point set near #FF55FF{place}&7.'
+  picker-closed: '&cYou can only pick your drop point while teams are forming.'
+  picker-placed: '&aSpawn picker wall placed for &f{map}&a, size &f{size}x{size}&a.'
+  picker-removed: '&aSpawn picker wall removed from &f{map}&a.'
+  picker-look: '&cLook at the bottom left block of the wall.'
+  picker-none: '&cThat map has no spawn picker wall.'
+  prelobby-set: '&aPrelobby of &f{map}&a set to your location.'
+  prelobby-cleared: '&aPrelobby of &f{map}&a cleared, players use the team lobby again.'
+  spawn-added: '&aSpawn point added to &f{map}&a, it has &f{count}&a now.'
+  spawn-removed: '&aSpawn point removed from &f{map}&a, &f{count} &aleft.'
+  spawn-cleared: '&aRemoved every spawn point from &f{map}&a.'
+  spawn-none: '&cThere is no spawn point within 5 blocks.'
+  map-events: '&f{map} &7runs &#FF55FF{events}&7.'
+  all-events: 'every event'
+  countdown: '&7The {event} starts in &#FF55FF{time}&7.'
+  countdown-skipped: '&aCountdown shortened.'
+  stopped: '#FF0000The event was cancelled.'
+  not-enough-players: '&cNot enough players joined, the event was cancelled.'
+  purged: '&7The game was full and you were not picked. Your odds are higher next game.'
+  purge-started: '&7The purge has begun. &#FF55FF{count} &7players will not make it.'
+  purge-done: '&7The game is full. &#FF55FF{kept} &7players were picked and &f{removed} &7sit this one out.'
+  selected: '&aYou made it into the game.'
+  team-select: '&7Team up now. You have &#FF55FF{time} &7to pick your teammates.'
+  solo-select: '&7Solo game. The bus leaves in &#FF55FF{time}&7.'
+  solo-select-arena: '&7Solo game. The fight starts in &#FF55FF{time}&7.'
+  mode-revealed: '&7This game is &#FF55FF{mode}&7.'
+  team-invite-sent: '&aInvite sent to &f{player}&a.'
+  team-invite-received: '&f{player} &7invited you to their team. &#FF55FFClick here &7or type &#FF55FF/team invite {player}&7.'
+  team-invite-hover: '&7Click to join the team of &f{player}&7.'
+  team-joined: '&f{player} &ajoined your team.'
+  team-you-joined: '&aYou joined team &f#{team} &awith &f{player}&a.'
+  team-you-kicked: '&7You removed &f{player} &7from your team.'
+  team-left: '&f{player} &7left your team.'
+  team-you-left: '&7You left your team.'
+  team-kicked: '&7You were removed from the team of &f{player}&7.'
+  team-full: '&cThat team is full.'
+  team-no-invite: '&cYou have no invite from &f{player}&c.'
+  team-already: '&cThat player is already in your team.'
+  team-denied: '&7You denied the invite from &f{player}&7.'
+  team-closed: '&cTeams can only be changed while an event is starting.'
+  team-solo: '&cThis event is solo, there are no teams.'
+  team-filled: '&7You were teamed up with &f{players}&7.'
+  team-self: '&cYou cannot invite yourself.'
+  team-not-leader: '&cOnly the team leader can do that.'
+  team-none: '&cYou are not in a team.'
+  preparing: '&7Preparing the map, the {event} starts in a moment.'
+  world-failed: '&cThe map could not be loaded: &f{error}'
+  eliminated: '&c☠ &f{player} &7was eliminated. &8(&f{alive} &7left&8)'
+  eliminated-by: '&c☠ &f{player} &7was eliminated by &f{killer}&7. &8(&f{alive} &7left&8)'
+  team-eliminated: '&7Team &#FF55FF{team} &7has been eliminated in &f{place} &7place.'
+  kill: '&aYou eliminated &f{player}&a.'
+  rebooted: '&f{player} &7was rebooted by &f{rebooter}&7.'
+  card-expired: '&7The reboot card of &f{player} &7expired.'
+  card-dropped: '&7The reboot card of &f{player} &7dropped at &#FF55FF{x} {y} {z}&7.'
+  card-collected: '&aYou picked up the reboot card of &f{player}&a.'
+  van-cooldown: '&cThis reboot van is ready in &f{time}&c.'
+  van-offline: '&cReboot vans are offline for the rest of the match.'
+  van-no-card: '&cBring the reboot card of a teammate to use the van.'
+  reboot-cancelled: '&cReboot cancelled.'
+  refill: '&7Every chest was refilled.'
+  airdrop: '&7An airdrop is landing at &#FF55FF{poi}&7. &8(&f{x}&8, &f{z}&8)'
+  airdrop-unknown-poi: 'the safe zone'
+  zone-shrinking: '&7The zone is closing to a radius of &#FF55FF{radius} &7blocks.'
+  no-royale-running: '&cNo royale is running right now.'
+  disguised: '&aYou are now disguised as &f{name}&a.'
+  undisguised: '&aYou are no longer disguised.'
+  not-disguised: '&cYou are not disguised.'
+  disguise-lobby-only: '&cYou can only change your disguise in the lobby.'
+  refill-forced: '&aEvery chest was refilled.'
+  airdrop-forced: '&aAirdrops are on the way.'
+  bot-unsupported: '&cTest bots need a Paper 1.20.5 or newer server.'
+  bots-added: '&aAdded &f{amount} &atest bots: &f{names}&a.'
+  bots-not-added: '&cNo test bot could join, check the console.'
+  bot-removed: '&aRemoved the test bot &f{name}&a.'
+  bots-removed: '&aRemoved &f{amount} &atest bots.'
+  bot-unknown: '&cThere is no test bot called &f{name}&c.'
+  bot-mode-set: '&aSet &f{target} &ato &f{mode} &amode.'
+  bot-mode-unknown: '&cUnknown bot mode, use fight, follow or idle.'
+  bots-empty: '&7There are no test bots online.'
+  bots-header: '#FF55FF&lTEST BOTS &7▶ &f{amount} online'
+  bots-row: '&7#{index} &8- #FF55FF{name} &8(&f{mode}&8, &f{health} hp&8)'
+  armor-upgraded: '&aYour &f{piece} &aupgraded to &f{tier}&a.'
+  armor-maxed: '&7Your armor is already maxed.'
+  sharpness-applied: '&aYour sword is now &fSharpness {level}&a.'
+  totem-bundle-opened: '&aThe bundle gave you &f{amount} totems&a.'
+  protection-applied: '&aYour armor is now &fProtection {level}&a.'
+  protection-maxed: '&cYour armor is already at &fProtection {level}&c.'
+  no-armor: '&cYou have no armor to upgrade.'
+  sharpness-maxed: '&cYour sword is already at &fSharpness {level}&c.'
+  no-sword: '&cYou have no sword to upgrade.'
+  pearls-blocked: '&cYour ender pearls are disabled for &f{seconds}s&c.'
+  pearl-stick-hit: '&aThe pearls of &f{player} &aare disabled.'
+  scrambled: '&cYour hotbar was scrambled by &f{player}&c.'
+  scramble-hit: '&aYou scrambled the hotbar of &f{player}&a.'
+  switched: '&aYou switched places with &f{player}&a.'
+  item-cooldown: '&cWait &f{seconds}s &cbefore using that again.'
+  item-disabled: '&cThat item is disabled.'
+  head-consumed: '&aYou consumed the head of &f{player}&a.'
+  winner: '&7Team &#FF55FF{team} &8(&f{players}&8) &7won the {event} with &#FF55FF{kills} &7kills.'
+  winner-solo: '&f{team} &7won the {event} with &#FF55FF{kills} &7kills.'
+  no-winner: '&7The {event} ended with no winner.'
+  command-blocked: '&cYou cannot use that command during a match.'
+  spectating: '&7You are now spectating the event.'
+  reconnect-back: '&aWelcome back. You are still in the match.'
+  reconnect-teammate-back: '&f{player} &7reconnected.'
+  reconnect-teammate-left: '&f{player} &7disconnected. They have &f{seconds}s &7to rejoin.'
+  reconnect-timeout: '&f{player} &7did not rejoin and was eliminated.'
+  staff-joined: '&7You joined the match as staff. Left click for the next player, sneak for the previous one, /royale staff for the menu.'
+  staff-left: '&7You left staff spectating.'
+  staff-in-match: '&cYou are playing in this match.'
+  staff-no-targets: '&cNo players are alive to watch.'
+  staff-watching: '&7Watching &f{player}&7.'
+  staff-visible: '&7You are now &fvisible &7to players.'
+  staff-invisible: '&7You are now &finvisible &7to players.'
+  admin-frozen: '&aThe match is frozen.'
+  admin-unfrozen: '&aThe match is running again.'
+  left-game: '&7You left the event.'
+  opted-out: '&7You will sit out the next event.'
+  opted-in: '&aYou are back in for the next event.'
+  join-running: '&7An event is running. Type &#FF55FF/royale spectate &7to watch.'
+  shop-bought: '&aYou bought &f{cosmetic}&a.'
+  shop-equipped: '&aYou equipped &f{cosmetic}&a.'
+  shop-unequipped: '&7You unequipped &f{cosmetic}&7.'
+  shop-poor: '&cYou need &f{price} &ccoins for that.'
+  shop-reward-only: '&f{cosmetic} &ccan only be earned by placing in an event.'
+  shop-not-today: '&f{cosmetic} &cis not in today''s shop. New hats in &f{time}&c.'
+  ping-self: '&7Your ping is &#FF55FF{ping}ms&7.'
+  ping-other: '&7The ping of &f{player} &7is &#FF55FF{ping}ms&7.'
+  cosmetic-earned: '&aYou earned the &f{cosmetic}&a.'
+  shop-locked: '&cYou need a rank to unlock that.'
+  coins-updated: '&aThe coins of &f{player} &aare now &#FF55FF{coins}&a.'
+  coins-invalid: '&cThe amount must be a positive number.'
+  given: '&aGave &f{amount}x {item} &ato &f{player}&a.'
+  unknown-item: '&cThere is no item called &f{item}&c.'
+  data-loading: '&cYour data is still loading, try again in a moment.'
+  map-import-busy: '&cAnother map import is still running.'
+  map-import-world-exists: '&cA world called &f{world} &calready exists.'
+  map-import-no-fawe: '&cInstall FastAsyncWorldEdit to import schematics.'
+  map-import-started: '&7Importing &f{source} &7as &f{map}&7.'
+  map-import-pasting: '&7Pasting &f{source}&7.'
+  map-import-failed: '&cThe import failed: &f{error}&c.'
+  map-import-unknown: '&cThere is no world or schematic called &f{source}&c. Drop it into &fplugins/BlazeRoyale/import&c.'
+  map-import-bad-radius: '&cThe radius must be a number of at least 16.'
+  map-import-ask-radius: '&7Type the zone radius in chat, or &fcancel&7.'
+  map-import-ask-name: '&7Type the map name in chat, or &fcancel&7.'
+  prompt-cancelled: '&7Cancelled.'
+  map-import-done:
+    - '#FF55FF&lMAP IMPORTED &7▶ &f{map}'
+    - '&7Zone radius &8- #FF55FF{radius} &7({blocks} blocks)'
+    - '&7Chests &8- #FF55FF{chests}'
+    - '&7Dragon height &8- #FF55FF{height}'
+  map-import-next: '<gray>Next: <click:run_command:/royale map tp {map}><white><u>[Visit]</u></white></click> <click:suggest_command:/royale map poi {map} add ><white><u>[Add a POI]</u></white></click> <click:run_command:/royale host><white><u>[Host]</u></white></click>'
+  start-items-set: '&7New games start with &f{mode}&7.'
+  map-created: '&aMap &f{map} &acreated with a radius of &f{radius}&a.'
+  map-exists: '&cThere is already a map called &f{map}&c.'
+  map-deleted: '&aMap &f{map} &adeleted.'
+  map-center: '&aThe center of &f{map} &ais now your location.'
+  map-radius: '&aThe radius of &f{map} &ais now &f{radius}&a.'
+  map-height: '&aThe drop height of &f{map} &ais now &f{height}&a.'
+  map-wrong-world: '&cStand in the world of &f{map} &cto do that.'
+  map-lobby-world: '&cBuild each map in its own world, not the lobby world.'
+  map-tp: '&aTeleported to &f{map}&a.'
+  map-busy: '&cYou cannot edit a map while it is hosted.'
+  poi-added: '&aPOI &f{poi} &aadded to &f{map}&a.'
+  poi-removed: '&aPOI &f{poi} &aremoved from &f{map}&a.'
+  poi-unknown: '&cThere is no POI called &f{poi} &cin &f{map}&c.'
+  chest-set: '&aChest at &f{x} {y} {z} &aset to &f{tier}&a.'
+  chest-removed: '&aChest at &f{x} {y} {z} &aremoved.'
+  chest-not-container: '&cLook at a chest or barrel within 6 blocks.'
+  chest-unknown: '&cThat container is not a royale chest.'
+  scan-started: '&7Scanning &f{chunks} &7chunks of &f{map}&7.'
+  scan-progress: '&7Scanned &f{done}&7/&f{chunks} &7chunks, found &#FF55FF{found} &7chests.'
+  scan-done: '&aFound &f{found} &achests in &f{map}&a.'
+  van-added: '&aReboot van added to &f{map}&a.'
+  van-removed: '&aReboot van removed from &f{map}&a.'
+  van-none: '&cThere is no reboot van within 5 blocks.'
+  map-list-header: '#FF55FF&lMAPS &7▶ &f{count}'
+  map-list-row: '&7#{n} &8- #FF55FF{map} &7radius &f{radius} &8┃ &f{chests} &7chests'
+  map-info:
+    - '#FF55FF&lMAP &7▶ &f{map}'
+    - '&7World &8- #FF55FF{world}'
+    - '&7Center &8- #FF55FF{center}'
+    - '&7Radius &8- #FF55FF{radius}'
+    - '&7Drop height &8- #FF55FF{height}'
+    - '&7Chests &8- #FF55FF{chests}'
+    - '&7POIs &8- #FF55FF{pois}'
+    - '&7Reboot vans &8- #FF55FF{vans}'
+    - '&7Prelobby &8- #FF55FF{prelobby}'
+    - '&7Spawn picker &8- #FF55FF{picker}'
+  top-header: '#FF55FF&l{stat} &7▶ &fTop {count}'
+  top-row: '&7#{n} &8- #FF55FF{player} &7{value}'
+  top-empty: '&7No players on this leaderboard yet.'
+  result-header: '#FF55FF&lMATCH RESULT &7▶ &f{place} place'
+  result-row: '&7{label} &8- #FF55FF{value}'
+  label-kills: Kills
+  label-coins: Coins
+  label-rating: Rating
+  label-xp: XP
+  status: '&7State &f{state} &8┃ &7event &f{event} &8┃ &7mode &f{mode} &8┃ &7map &f{map}'

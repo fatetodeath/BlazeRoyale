@@ -1,0 +1,610 @@
+lobby-items:
+  team:
+    material: PLAYER_HEAD
+    name: '&#FF5693Team'
+    lore:
+      - '&7Invite friends to your team.'
+      - ''
+      - '&#FFF176Right-click to open'
+  teammate:
+    name: '&f{player} &7Teammate'
+    lore:
+      - '&7In your team for this game.'
+      - ''
+      - '&#FFF176Right-click to open'
+  launch:
+    material: FEATHER
+    name: '&#E8F6FFLaunch'
+    lore:
+      - '&7Launches you the way you look.'
+      - ''
+      - '&#FFF176Right-click to launch'
+  elytra:
+    material: ELYTRA
+    name: '&#FFAA55Rank Glider'
+    lore:
+      - '&7Glide around the lobby.'
+      - '&7A perk for ranked players.'
+  shop:
+    material: CHEST
+    name: '&#B07CFFCosmetics'
+    lore:
+      - '&7Hats, kill effects and more.'
+      - ''
+      - '&#FFF176Right-click to open'
+  host:
+    material: NETHER_STAR
+    name: '&#FFAA55Host Event'
+    lore:
+      - '&7Start a royale or an arena event.'
+      - ''
+      - '&#FFF176Right-click to open'
+  stats:
+    material: BOOK
+    name: '&#FFAA55Your Stats'
+    lore:
+      - '&7Wins, kills, rating and coins.'
+      - ''
+      - '&#FFF176Right-click to open'
+  vote:
+    material: PAPER
+    name: '&#FFAA55Vote'
+    lore:
+      - '&7Pick the next event or kit.'
+      - ''
+      - '&#FFF176Right-click to vote'
+  jump:
+    material: FEATHER
+    name: '&#FFAA55Jump'
+    lore:
+      - '&7Leap off the dragon.'
+      - ''
+      - '&#FFF176Right-click to jump'
+
+filler:
+  material: BLACK_STAINED_GLASS_PANE
+
+return:
+  material: ARROW
+  name: '&#FF6B6BBack'
+  lore:
+    - '&7Go back to the last menu.'
+    - ''
+    - '&#FFF176Click to go back'
+
+close:
+  material: BARRIER
+  name: '&#FF6B6BClose'
+  lore:
+    - '&7Close this menu.'
+    - ''
+    - '&#FFF176Click to close'
+
+previous-page:
+  material: ARROW
+  name: '&#FFAA55Previous Page'
+  lore:
+    - ''
+    - '&#FFF176Click to go back'
+
+next-page:
+  material: ARROW
+  name: '&#FFAA55Next Page'
+  lore:
+    - ''
+    - '&#FFF176Click to go forward'
+
+team:
+  title: 'ᴛᴇᴀᴍ ({size}/{max})'
+  leader:
+    name: '&#FFD85E{name}'
+    lore:
+      - '&7Team leader.'
+  member:
+    name: '&f{name}'
+    lore:
+      - '&7Teammate.'
+      - ''
+      - '&cShift-click to remove'
+  member-view:
+    name: '&f{name}'
+    lore:
+      - '&7Teammate.'
+  empty:
+    material: GRAY_STAINED_GLASS_PANE
+    name: '&7Empty Slot'
+    lore:
+      - '&7Nobody is here yet.'
+      - ''
+      - '&#FFF176Click to invite'
+  invite:
+    name: '&#5CF2E1{name}'
+    lore:
+      - '&7Invited you to their team.'
+      - ''
+      - '&#FFF176Click to accept'
+      - '&cShift-click to deny'
+  leave:
+    material: RED_DYE
+    name: '&#FF5C5CLeave Team'
+    lore:
+      - '&7Leave your current team.'
+      - ''
+      - '&#FFF176Click to leave'
+  info:
+    material: WRITABLE_BOOK
+    name: '&#FF5693{mode} Royale'
+    lore:
+      - '&7Teams of &f{max} &7drop together.'
+      - '&7Teams that are not full get filled.'
+
+invite:
+  title: 'ɪɴᴠɪᴛᴇ ᴀ ᴘʟᴀʏᴇʀ ({page}/{pages})'
+  player:
+    name: '&f{name}'
+    lore:
+      - '&7Ask this player to join your team.'
+      - ''
+      - '&#FFF176Click to invite'
+
+shop:
+  title: 'ᴄᴏꜱᴍᴇᴛɪᴄꜱ'
+  balance:
+    material: GOLD_INGOT
+    name: '&#FFD85EYour Coins'
+    lore:
+      - '&f{coins} &7coins'
+      - ''
+      - '&8Win games to earn more.'
+  daily:
+    material: CLOCK
+    name: '&#8DFB08Daily Shop'
+    lore:
+      - '&7New hats on sale every day.'
+      - ''
+      - '&#FFF176Click to open'
+  categories:
+    hats:
+      material: DRAGON_HEAD
+      name: '&#FF5693Hats'
+      lore:
+        - '&7Every hat and its price.'
+        - ''
+        - '&#FFF176Click to open'
+    kill-effects:
+      material: DIAMOND_SWORD
+      name: '&#FF5C5CKill Effects'
+      lore:
+        - '&7Animations played on your kills.'
+        - ''
+        - '&#FFF176Click to open'
+    victory-effects:
+      material: FIREWORK_ROCKET
+      name: '&#FFD85EVictory Effects'
+      lore:
+        - '&7Effects played when you win.'
+        - ''
+        - '&#FFF176Click to open'
+
+cosmetics:
+  title: '{category} ({page}/{pages})'
+  hat-name: '&#FF5693{name}'
+  confirm-name: '&#{accent}{name}'
+  buy:
+    name: '&#{accent}{name}'
+    lore:
+      - '&7Price: &e{price} coins'
+      - ''
+      - '&#FFF176Click to buy'
+  equip:
+    name: '&#{accent}{name}'
+    lore:
+      - '&aOwned'
+      - ''
+      - '&#FFF176Click to equip'
+  equipped:
+    name: '&#{accent}{name} &a✔'
+    lore:
+      - '&aEquipped'
+      - ''
+      - '&#FFF176Click to unequip'
+  reward:
+    name: '&#{accent}{name}'
+    lore:
+      - '&7Event reward only.'
+      - '&7Earned by placing in a royale.'
+  rotating:
+    name: '&#{accent}{name}'
+    lore:
+      - '&7Price: &e{price} coins'
+      - ''
+      - '&8Not in today''s shop'
+  accents:
+    hats: 'FF5693'
+    kill-effects: 'FF5C5C'
+    victory-effects: 'FFD85E'
+  names:
+    hats: ʜᴀᴛꜱ
+    kill-effects: ᴋɪʟʟ ᴇꜰꜰᴇᴄᴛꜱ
+    victory-effects: ᴠɪᴄᴛᴏʀʏ ᴇꜰꜰᴇᴄᴛꜱ
+
+daily-shop:
+  title: 'ᴅᴀɪʟʏ ꜱʜᴏᴘ'
+  hat:
+    name: '&#FF5693{name}'
+    lore:
+      - '&7Price: &e{price} coins'
+      - ''
+      - '&#FFF176Click to buy'
+  owned:
+    name: '&#FF5693{name}'
+    lore:
+      - '&aOwned'
+      - ''
+      - '&#FFF176Click to equip'
+  equipped:
+    name: '&#FF5693{name} &a✔'
+    lore:
+      - '&aEquipped'
+      - ''
+      - '&#FFF176Click to unequip'
+  refresh:
+    material: CLOCK
+    name: '&#FFD85ENew Hats'
+    lore:
+      - '&7The shop changes every day.'
+      - '&7Next hats in &f{time}&7.'
+  all-hats:
+    material: PAPER
+    name: '&#FF5693All Hats'
+    lore:
+      - '&7Every hat and its price.'
+      - ''
+      - '&#FFF176Click to open'
+  empty:
+    material: BARRIER
+    name: '&cNo Hats'
+    lore:
+      - '&7There are no hats for sale today.'
+
+confirm:
+  title: 'ᴄᴏɴꜰɪʀᴍ ᴘᴜʀᴄʜᴀꜱᴇ'
+  confirm:
+    material: LIME_DYE
+    name: '&aConfirm'
+    lore:
+      - '&7Buy &f{name} &7for &e{price} coins&7.'
+      - ''
+      - '&#FFF176Click to confirm'
+  cancel:
+    material: RED_DYE
+    name: '&cCancel'
+    lore:
+      - '&7Keep your coins.'
+      - ''
+      - '&#FFF176Click to cancel'
+
+stats:
+  title: '{player}''ꜱ ꜱᴛᴀᴛꜱ'
+  name: '&#{accent}{name}'
+  entries:
+    wins:
+      material: GOLD_INGOT
+      accent: 'FFD85E'
+      name: 'Wins'
+      text: 'Royales won'
+    kills:
+      material: IRON_SWORD
+      accent: 'FF5C5C'
+      name: 'Kills'
+      text: 'Players eliminated'
+    deaths:
+      material: SKELETON_SKULL
+      accent: 'B7C3D0'
+      name: 'Deaths'
+      text: 'Times eliminated'
+    games:
+      material: ELYTRA
+      accent: '5C9DFF'
+      name: 'Games'
+      text: 'Royales played'
+    kdr:
+      material: END_CRYSTAL
+      accent: 'E58CFF'
+      name: 'K/D'
+      text: 'Kills per death'
+    rating:
+      material: NETHER_STAR
+      accent: '5CF2E1'
+      name: 'Rating'
+      text: 'Ranked rating'
+    coins:
+      material: SUNFLOWER
+      accent: 'FFD85E'
+      name: 'Coins'
+      text: 'Coins to spend'
+    reboots:
+      material: BEACON
+      accent: '7CFC9A'
+      name: 'Reboots'
+      text: 'Teammates rebooted'
+  lore:
+    - '&f{value}'
+    - '&8{text}'
+
+vote:
+  title-event: 'ᴠᴏᴛᴇ ꜰᴏʀ ᴛʜᴇ ᴇᴠᴇɴᴛ'
+  title-mode: 'ᴠᴏᴛᴇ ꜰᴏʀ ᴛʜᴇ ᴍᴏᴅᴇ'
+  title-kit: 'ᴠᴏᴛᴇ ꜰᴏʀ ᴛʜᴇ ᴋɪᴛ'
+  option:
+    name: '&#{accent}{name}'
+    lore:
+      - '&7Votes: &f{votes}'
+      - ''
+      - '&#FFF176Click to vote'
+  option-voted:
+    name: '&#{accent}{name} &a✔'
+    lore:
+      - '&7Votes: &f{votes}'
+      - ''
+      - '&aYou voted for this'
+
+host:
+  title: 'ʜᴏꜱᴛ ᴀɴ ᴇᴠᴇɴᴛ'
+  random-map: Random
+  event:
+    name: '&#{accent}{name}'
+    lore:
+      - '&7Host this event.'
+      - ''
+      - '&#FFF176Click to select'
+  event-selected:
+    name: '&#{accent}{name} &a✔'
+    lore:
+      - '&aSelected'
+  vote:
+    material: PAPER
+    name: '&#FFAA55Player Vote'
+    lore:
+      - '&7Let the players pick the event.'
+      - ''
+      - '&#FFF176Click to select'
+  vote-selected:
+    material: PAPER
+    name: '&#FFAA55Player Vote &a✔'
+    lore:
+      - '&aSelected'
+  mode:
+    name: '&#5CF2E1{name}'
+    lore:
+      - '&7Teams of &f{size}&7.'
+      - ''
+      - '&#FFF176Click to select'
+  mode-selected:
+    name: '&#5CF2E1{name} &a✔'
+    lore:
+      - '&7Teams of &f{size}&7.'
+      - ''
+      - '&aSelected'
+  map:
+    material: FILLED_MAP
+    name: '&#FFAA55Map: &f{map}'
+    lore:
+      - '&7The map this event is played on.'
+      - ''
+      - '&#FFF176Click to switch'
+  countdown:
+    material: CLOCK
+    name: '&#FFAA55Countdown: &f{minutes} min'
+    lore:
+      - '&7How long players get to join.'
+      - ''
+      - '&#FFF176Click to change'
+  start-items-kit:
+    material: NETHERITE_SWORD
+    name: '&#FFAA55Start Items: &fKit'
+    lore:
+      - '&7Everyone starts with the full kit.'
+      - ''
+      - '&#FFF176Click to switch'
+  start-items-empty:
+    material: BARRIER
+    name: '&#FFAA55Start Items: &fNone'
+    lore:
+      - '&7Everyone starts with empty hands.'
+      - '&7Gear is found in chests.'
+      - ''
+      - '&#FFF176Click to switch'
+  start:
+    material: LIME_DYE
+    name: '&aStart Event'
+    lore:
+      - '&7Start the countdown for everyone.'
+      - ''
+      - '&#FFF176Click to start'
+  mode-icons:
+    - SKELETON_SKULL
+    - CREEPER_HEAD
+    - ZOMBIE_HEAD
+    - DRAGON_HEAD
+    - PIGLIN_HEAD
+  random-size: 'a random size'
+  countdown-options:
+    - 1
+    - 5
+    - 10
+    - 15
+
+map-import:
+  title-pick: 'ɪᴍᴘᴏʀᴛ ᴀ ᴍᴀᴘ'
+  title-size: 'ᴍᴀᴘ ꜱɪᴢᴇ'
+  title-confirm: 'ᴄᴏɴꜰɪʀᴍ ɪᴍᴘᴏʀᴛ'
+  unknown-size: 'Unknown size'
+  source-world:
+    material: GRASS_BLOCK
+    name: '&#FFAA55{name}'
+    lore:
+      - '&7World folder, {size}.'
+      - ''
+      - '&#FFF176Click to pick'
+  source-schematic:
+    material: PAPER
+    name: '&#FFAA55{name}'
+    lore:
+      - '&7Schematic, {size}.'
+      - ''
+      - '&#FFF176Click to pick'
+  empty:
+    material: BARRIER
+    name: '&#FF6B6BNothing To Import'
+    lore:
+      - '&7Drop a world folder, a world .zip'
+      - '&7or a schematic into'
+      - '&fplugins/BlazeRoyale/import&7.'
+  refresh:
+    material: CLOCK
+    name: '&#FFAA55Refresh'
+    lore:
+      - '&7Look for new files.'
+      - ''
+      - '&#FFF176Click to refresh'
+  info:
+    material: BOOK
+    name: '&#FFAA55How It Works'
+    lore:
+      - '&7Drop a world folder, a world .zip'
+      - '&7or a schematic into'
+      - '&fplugins/BlazeRoyale/import&7,'
+      - '&7then pick it here.'
+  size-detected:
+    material: COMPASS
+    name: '&#FFAA55Detected: &f{radius}'
+    lore:
+      - '&7Matches the map itself.'
+      - '&7Zone of &f{blocks} &7blocks.'
+      - ''
+      - '&#FFF176Click to pick'
+  size-small:
+    material: LIME_DYE
+    name: '&#FFAA55Small: &f{radius}'
+    lore:
+      - '&7Zone of &f{blocks} &7blocks.'
+      - ''
+      - '&#FFF176Click to pick'
+  size-medium:
+    material: YELLOW_DYE
+    name: '&#FFAA55Medium: &f{radius}'
+    lore:
+      - '&7Zone of &f{blocks} &7blocks.'
+      - ''
+      - '&#FFF176Click to pick'
+  size-large:
+    material: ORANGE_DYE
+    name: '&#FFAA55Large: &f{radius}'
+    lore:
+      - '&7Zone of &f{blocks} &7blocks.'
+      - ''
+      - '&#FFF176Click to pick'
+  size-huge:
+    material: RED_DYE
+    name: '&#FFAA55Huge: &f{radius}'
+    lore:
+      - '&7Zone of &f{blocks} &7blocks.'
+      - ''
+      - '&#FFF176Click to pick'
+  size-custom:
+    material: NAME_TAG
+    name: '&#FFAA55Custom'
+    lore:
+      - '&7Type your own radius in chat.'
+      - ''
+      - '&#FFF176Click to type'
+  name:
+    material: NAME_TAG
+    name: '&#FFAA55Name: &f{map}'
+    lore:
+      - '&7What the map is called.'
+      - ''
+      - '&#FFF176Click to rename'
+  summary:
+    material: FILLED_MAP
+    name: '&#FFAA55{map}'
+    lore:
+      - '&7Source: &f{source}'
+      - '&7Starting zone radius: &f{radius}'
+      - '&7Zone size: &f{blocks} &7blocks'
+  start:
+    material: LIME_STAINED_GLASS_PANE
+    name: '&aImport {map}'
+    lore:
+      - '&7Copy the map and set it up.'
+      - ''
+      - '&#FFF176Click to import'
+
+staff:
+  title: 'ꜱᴛᴀꜰꜰ ᴍᴇɴᴜ ({page}/{pages})'
+  player:
+    name: '&f{name}'
+    lore:
+      - '&7Health: &f{health}'
+      - '&7Mode: &f{mode}'
+      - ''
+      - '&#FFF176Click to watch'
+  mode-invisible:
+    name: '&#FFAA55Invisible'
+    lore:
+      - '&7Players cannot see you.'
+      - ''
+      - '&#FFF176Click to become visible'
+  mode-visible:
+    name: '&#FFAA55Visible'
+    lore:
+      - '&7Players can see you.'
+      - ''
+      - '&#FFF176Click to become invisible'
+  admin:
+    name: '&#FF6B6BMatch Admin'
+    lore:
+      - '&7Refill chests, airdrops, freeze or end.'
+      - ''
+      - '&#FFF176Click to open'
+  leave:
+    material: GLOBE_BANNER_PATTERN
+    name: '&#FF6B6BLeave'
+    lore:
+      - '&7Stop spectating and return to the lobby.'
+      - ''
+      - '&#FFF176Click to leave'
+
+staff-admin:
+  title: 'ᴍᴀᴛᴄʜ ᴀᴅᴍɪɴ'
+  refill:
+    name: '&#FFAA55Refill Chests'
+    lore:
+      - '&7Refill every chest in the match.'
+      - ''
+      - '&#FFF176Click to refill'
+  airdrop:
+    name: '&#FFAA55Airdrop'
+    lore:
+      - '&7Send the airdrops now.'
+      - ''
+      - '&#FFF176Click to launch'
+  freeze:
+    name: '&#FFAA55Freeze Match'
+    lore:
+      - '&7Stop all players from moving.'
+      - ''
+      - '&#FFF176Click to freeze'
+  unfreeze:
+    name: '&#8DFB08Unfreeze Match'
+    lore:
+      - '&7Let players move again.'
+      - ''
+      - '&#FFF176Click to unfreeze'
+  end:
+    name: '&#FF0000End Match'
+    lore:
+      - '&7Stop the match right now.'
+      - ''
+      - '&#FFF176Click to end'
